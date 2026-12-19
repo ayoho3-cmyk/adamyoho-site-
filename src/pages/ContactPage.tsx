@@ -33,7 +33,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
   const [consultingBudget, setConsultingBudget] = useState('$25,000 – $50,000');
 
   // Branch 2: Events fields
-  const [eventFormat, setEventFormat] = useState('Chef’s Table (8–14 Guests)');
+  const [eventFormat, setEventFormat] = useState('Seated Dinner');
   const [eventDate, setEventDate] = useState('');
   const [eventGuestCount, setEventGuestCount] = useState('12');
   const [eventLocation, setEventLocation] = useState('');
@@ -487,17 +487,18 @@ export const ContactPage: React.FC<ContactPageProps> = ({
 
                   <div>
                     <label className="font-mono-kitchen text-[10px] tracking-[2px] text-[#9c9488] block mb-1">
-                      DESIRED TASTING FORMAT
+                      EVENT FORMAT
                     </label>
                     <select
                       value={eventFormat}
                       onChange={(e) => setEventFormat(e.target.value)}
                       className="w-full bg-[#0d0d0c] border border-[#423e38] text-[#f5f0e8] p-2.5 text-xs font-mono-kitchen"
                     >
-                      <option value="Chef’s Table (8–14 Guests)">Chef’s Table (8–14 Guests)</option>
-                      <option value="Multi-Course Dinner (8–24 Guests)">Multi-Course Dinner (8–24 Guests)</option>
-                      <option value="Banquet (Up to 60 Guests)">Banquet (Up to 60 Guests)</option>
-                      <option value="Custom Culinary Commission">Custom Culinary Commission</option>
+                      <option value="Seated Dinner">Seated Dinner</option>
+                      <option value="Cocktail Party">Cocktail Party</option>
+                      <option value="Wedding / Rehearsal Dinner">Wedding / Rehearsal Dinner</option>
+                      <option value="Family-Style Gathering">Family-Style Gathering</option>
+                      <option value="Something Else / Not Sure Yet">Something Else / Not Sure Yet</option>
                     </select>
                   </div>
 
