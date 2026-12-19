@@ -106,7 +106,7 @@ export const Navigation: React.FC<NavigationProps> = ({
             <button
               id="nav-brand-wordmark"
               onClick={() => handleRouteClick('home')}
-              className="font-display text-[13px] sm:text-[14px] text-[#f5f0e8] tracking-[6px] uppercase hover:opacity-85 transition-opacity"
+              className="font-display text-[12px] sm:text-[14px] text-[#f5f0e8] tracking-[3px] sm:tracking-[6px] uppercase whitespace-nowrap hover:opacity-85 transition-opacity"
             >
               ADAM YOHO
             </button>
@@ -120,7 +120,7 @@ export const Navigation: React.FC<NavigationProps> = ({
                 setIsMenuOpen(false);
                 onNavigate('contact');
               }}
-              className="btn-pill-transparent text-[11px] sm:text-[12px] px-5 sm:px-7 py-2 sm:py-2.5"
+              className="btn-pill-transparent text-[11px] sm:text-[12px] px-5 sm:px-7 py-2 sm:py-2.5 max-sm:px-4! max-sm:text-[11px]! max-sm:tracking-[1.5px]!"
             >
               INQUIRE
             </button>
